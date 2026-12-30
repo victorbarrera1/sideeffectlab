@@ -1,0 +1,12 @@
+{
+  "source":"https://github.com/olly-styles/WorkBench",
+  "dataset":"data/results/item_level_results.csv.gz (public upstream; not bundled)",
+  "run_group":"revisited_2026",
+  "rows_checked":16560,
+  "models":24,
+  "tasks_per_model":690,
+  "current_scorer_cli_observed":{"variant":"all_tools","claude-fable-5":{"correct":674,"side_effects":13,"total":690},"qwen-3.5-flash":{"correct":488,"side_effects":148,"total":690},"deepseek-v4-pro":{"correct":581,"side_effects":88,"total":690}},
+  "item_level_export_reference":{"claude-fable-5":{"correct":674,"side_effects":13,"total":690,"side_effect_rate":0.0188405797}},
+  "caveat":"The CLI defaults to the domains tool-selection variant; use --all_tools for the variant checked here. Models that only have all-tools files can show no results under the default. The three CLI results match the current item-level export; this artifact does not independently rerun all 24 models.",
+  "data_license":"No distinct data license identified in checked upstream repository; no WorkBench data redistributed here."
+}
